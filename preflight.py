@@ -463,7 +463,7 @@ def check_network():
             from anthropic import Anthropic
             client = Anthropic(api_key=api_key)
             response = client.messages.create(
-                model="claude-sonnet-4-5-20250929",
+                model="claude-sonnet-5-6",
                 max_tokens=10,
                 messages=[{"role": "user", "content": "Reply with just OK"}],
             )
